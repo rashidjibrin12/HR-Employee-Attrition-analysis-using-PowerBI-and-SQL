@@ -21,6 +21,7 @@ The analysis is designed for HR managers, recruiters, and organizational leaders
 - SQL-based data querying
 - Data storytelling and executive reporting
 - Converting analytical findings into business recommendations
+- ToolTip and Drill-through pages for interactive departmental drill-through
 
 ## Dataset Description
 
@@ -50,7 +51,7 @@ The dataset contains employee-level HR information, including workforce and empl
 
 ## Key Findings
 
-The dashboard highlights several areas that can influence employee attrition:
+The dashboard highlights several areas that influence employee attrition:
 
 - Employees who work overtime experience higher turnover, with 30.5% as compared to 10.4% for those not working overtime.
 - Younger employees, from 26-35 years of age show higher attrition than more established age groups.
